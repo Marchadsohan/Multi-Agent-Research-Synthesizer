@@ -1,0 +1,28 @@
+# ─── Core LLM / Agent Framework ──────────────────────────────────────────────
+langchain>=0.3.0
+langchain-classic>=1.0.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-huggingface>=0.1.0
+langchain-text-splitters>=0.3.0
+
+# ─── Vector Store ─────────────────────────────────────────────────────────────
+chromadb>=0.5.0
+
+# ─── Embeddings (local, PyTorch-backed) ───────────────────────────────────────
+torch>=2.2.0
+sentence-transformers>=3.0.0
+
+# ─── ArXiv & PDF ingestion ────────────────────────────────────────────────────
+arxiv>=2.1.0
+pymupdf>=1.24.0                  # fitz – fast PDF text extraction
+requests>=2.31.0
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+tenacity>=8.3.0                  # retry logic for API calls
+rich>=13.7.0                     # pretty console output
+tiktoken>=0.7.0                  # token counting for context budgets
